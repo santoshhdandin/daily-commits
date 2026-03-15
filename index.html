@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Commits</title>
+    <meta name="description"
+        content="Track daily habits and compete against your colleague in an IT-themed hustle format.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="background-layer"></div>
+    <div class="container">
+        <header>
+            <h1>Daily Commits</h1>
+            <div class="controls">
+                <input type="date" id="datePicker">
+                <button id="historyBtn" class="btn btn-secondary">VIEW HISTORY 📚</button>
+                <button id="resetBtn" class="btn btn-danger">RESET DAY</button>
+            </div>
+        </header>
+
+        <main class="profiles-container">
+            <!-- Santosh Profile -->
+            <section class="profile-card" id="profile-1">
+                <div class="profile-header">
+                    <div class="avatar-wrap">
+                        <img src="assets/santosh_pro.png" alt="Santosh the Macintosh">
+                    </div>
+                    <h2>Santosh the Macintosh</h2>
+                    <p class="tagline">"Compile, Sleep, Repeat"</p>
+                </div>
+
+                <div class="activities-list" id="activities-1">
+                    <!-- Activities go here via JS -->
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn btn-primary btn-lock" id="action-btn-1">Lock & Share 🔗</button>
+                    <div class="share-box hidden" id="share-box-1">
+                        <label>Share this link to challenge your colleague:</label>
+                        <div class="share-input-group">
+                            <input type="text" id="share-input-1" readonly>
+                            <button id="copy-btn-1">Copy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overlay hidden" id="overlay-1">
+                    <div class="overlay-content">
+                        <span class="lock-icon">🔒</span>
+                        <h3>Locked</h3>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Result Center Area -->
+            <div class="center-result hidden" id="center-result">
+                <div class="graphic" id="result-graphic">🏆</div>
+                <h2 id="result-title" class="result-title">Winner Title Here</h2>
+                <div class="message" id="result-message">Winner Message Here</div>
+                <div id="score-breakdown" class="score-breakdown"></div>
+                <button class="btn btn-primary" id="shareResultBtn" style="margin-top: 1.5rem;">Share Final Result
+                    🔗</button>
+            </div>
+
+            <!-- Jaimy Profile -->
+            <section class="profile-card" id="profile-2">
+                <div class="profile-header">
+                    <div class="avatar-wrap">
+                        <img src="assets/jaimy_pro.png" alt="Jaimy the Flame-y">
+                    </div>
+                    <h2>Jaimy the Flame-y</h2>
+                    <p class="tagline">"Blazing through the backlog"</p>
+                </div>
+
+                <div class="activities-list" id="activities-2">
+                    <!-- Activities go here via JS -->
+                </div>
+
+                <div class="profile-actions">
+                    <button class="btn btn-primary btn-lock" id="action-btn-2">Lock & Share 🔗</button>
+                    <div class="share-box hidden" id="share-box-2">
+                        <label>Share this link to challenge your colleague:</label>
+                        <div class="share-input-group">
+                            <input type="text" id="share-input-2" readonly>
+                            <button id="copy-btn-2">Copy</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overlay hidden" id="overlay-2">
+                    <div class="overlay-content">
+                        <span class="lock-icon">🔒</span>
+                        <h3>Locked</h3>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast" id="toastMsg">Link copied to clipboard!</div>
+
+    <!-- History Modal -->
+    <div class="modal hidden" id="historyModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Match History</h2>
+                <button id="closeHistoryBtn" class="btn-close">&times;</button>
+            </div>
+            <div class="modal-body" id="historyList">
+                <!-- History items injected here via JS -->
+            </div>
+            <div class="modal-footer">
+                <button id="clearHistoryBtn" class="btn btn-danger btn-sm">Clear History</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
